@@ -1,0 +1,89 @@
+@font-face{
+    font-family: 'MyFont';
+    src: url('font/HELVETICANEUE-THIN.OTF') format('truetype');
+}
+
+.body{
+    background: linear-gradient(to right, #4457fd, #63d3e3);
+    color: #ffffff;
+    font-family: 'MyFont', sans-serif;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+}
+
+.logo{
+    width: 140px;
+    height: auto;
+}
+
+.nav a{
+    color: #ffffff;
+    font-family: 'MyFont'; 
+    font-size: 16px;
+    text-decoration: none;
+    margin-left: 30px;
+    transition:  color 0.3s;
+}
+
+.nav a:hover{
+    color: #63d3e3;
+}
+
+.div2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px ;
+}
+
+.div3{
+    max-width: 50%;
+}
+
+.div3 h1 {
+    font-size: 42px;
+    font-weight: 100;
+    letter-spacing: 1px;
+    line-height: 1.4;
+}
+
+.div3 h4{
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 80;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.div4{
+    border: 1px solid #ffffff;
+    display: inline-block;
+    border-radius: 25px;
+    margin-top: 40px;
+    padding: 10px 20px;
+    letter-spacing: 1px;
+    transition: all 0.3s; 
+}
+
+.div4 a {
+    color: #ffffff;      
+    text-decoration: none; 
+    font-family: 'MyFont';
+    font-size: 15px;
+    align-items: center;
+}
+
+.div4:hover {
+    background-color: #ffffff; 
+}
+
+.div4:hover a {
+    color: #4457fd; 
+}
+
+
